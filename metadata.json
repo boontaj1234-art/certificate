@@ -1,0 +1,6 @@
+{
+  "name": "ระบบออกเกียรติบัตร กลุ่มฯ ตะเคียนลมศักดิ์",
+  "description": "ระบบออกเกียรติบัตรและทะเบียนคุมหมายเลขเกียรติบัตร กลุ่มพัฒนาคุณภาพการศึกษาตะเคียนลมศักดิ์ สพป.ศรีสะเกษ เขต 3",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
